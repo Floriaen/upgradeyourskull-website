@@ -124,7 +124,7 @@
     },
     {
         "name": "Bloody Party",
-        "date": "2013-10",
+        "date": "2013-11",
         "description": "Grab the money and avoid the blood monsters.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/bloodyparty.png",
@@ -136,15 +136,6 @@
                 "url": "http://gamejolt.com/games/arcade/bloody-party/19344/"
             }
         ]
-    },
-    {
-        "name": "Live To Die",
-        "date": "2013",
-        "description": "I need your help.",
-        "contest": "One Game A Month",
-        "banner": "../images/game/banners/livetodie.png",
-        "url": "https://legacy.upgradeyourskull.com/livetodie.html",
-        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>"
     },
     {
         "name": "Reaching The Hatch",
@@ -164,6 +155,15 @@
                 "url": "http://gamejolt.com/games/arcade/reaching-the-hatch/18840"
             }
         ]
+    },
+    {
+        "name": "Live To Die",
+        "date": "2013-09",
+        "description": "I need your help.",
+        "contest": "One Game A Month",
+        "banner": "../images/game/banners/livetodie.png",
+        "url": "https://legacy.upgradeyourskull.com/livetodie.html",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>"
     },
     {
         "name": "Sewer World",
