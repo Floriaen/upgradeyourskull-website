@@ -5,18 +5,18 @@ import Footer from '../../components/Footer.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
 ---
 
-<BaseLayout title="Privacy Policy — DIGGER" description="Privacy policy for DIGGER by Upgrade Your Skull">
+<BaseLayout title="Privacy Policy — Creuseur" description="Privacy policy for Creuseur by Upgrade Your Skull">
   <Header />
 
   <main class="max-w-6xl mx-auto px-4 py-12">
     <article class="max-w-3xl">
-      <SectionHeading title="Privacy Policy — DIGGER" />
-      <p class="text-sm mb-10" style="color:var(--color-text-muted)">Last updated: May 14, 2026</p>
+      <SectionHeading title="Privacy Policy — Creuseur" />
+      <p class="text-sm mb-10" style="color:var(--color-text-muted)">Last updated: December 26, 2026</p>
 
       <section class="mb-10">
         <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">1. Who we are</h3>
         <p class="leading-relaxed">
-          DIGGER is developed and published by Upgrade Your Skull. For any privacy-related questions, contact us at:
+          Creuseur is developed and published by Upgrade Your Skull. For any privacy-related questions, contact us at:{' '}
           <a href="mailto:privacy@upgradeyourskull.com" class="underline">privacy@upgradeyourskull.com</a>
         </p>
       </section>
@@ -24,17 +24,24 @@ import SectionHeading from '../../components/SectionHeading.astro';
       <section class="mb-10">
         <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">2. What data we collect</h3>
         <p class="leading-relaxed mb-3">
-          DIGGER does not collect any personal information. We do not ask for your name, email address, location, or any data that could identify you.
+          Creuseur does not ask for your name or email address, and has no accounts. It collects:
         </p>
+        <ul class="list-disc pl-6 mb-3 leading-relaxed">
+          <li>gameplay statistics: runs started and finished, depth, coins, duration and cause of death</li>
+          <li>app activity: when the app is installed, updated, opened or sent to the background</li>
+          <li>technical information: app version, game language and basic device information</li>
+          <li>a random identifier created for each install</li>
+          <li>your approximate location (country and sometimes city), derived from your IP address</li>
+        </ul>
         <p class="leading-relaxed">
-          We collect anonymous usage statistics — such as gameplay events, session duration, and feature interactions — for the sole purpose of understanding how the game is used and improving it. This data cannot be linked back to any individual.
+          We use this data only to understand how the game is played and to improve it.
         </p>
       </section>
 
       <section class="mb-10">
         <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">3. Analytics</h3>
         <p class="leading-relaxed">
-          We use PostHog to collect anonymous analytics. PostHog processes aggregated, non-personal event data. No personally identifiable information is transmitted. You can review PostHog's own privacy practices at
+          This data is sent over an encrypted connection to PostHog, which processes it on our behalf on servers in the European Union. You can review PostHog's own privacy practices at{' '}
           <a href="https://posthog.com/privacy" class="underline" target="_blank" rel="noopener noreferrer">posthog.com/privacy</a>.
         </p>
       </section>
@@ -47,21 +54,29 @@ import SectionHeading from '../../components/SectionHeading.astro';
       </section>
 
       <section class="mb-10">
-        <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">5. Children</h3>
+        <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">5. Data retention and deletion</h3>
         <p class="leading-relaxed">
-          DIGGER does not knowingly collect any data from children under 13.
+          We keep this data for up to 12 months. To ask for its deletion, write to{' '}
+          <a href="mailto:privacy@upgradeyourskull.com" class="underline">privacy@upgradeyourskull.com</a>. As the data is not linked to your name, we may need details such as the date and time you played to find it.
         </p>
       </section>
 
       <section class="mb-10">
-        <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">6. Changes to this policy</h3>
+        <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">6. Children</h3>
+        <p class="leading-relaxed">
+          The game collects the same data for all players, whatever their age. It is never used for advertising. Parents can contact us at the address below.
+        </p>
+      </section>
+
+      <section class="mb-10">
+        <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">7. Changes to this policy</h3>
         <p class="leading-relaxed">
           We may update this policy occasionally. The &ldquo;Last updated&rdquo; date at the top of this page reflects the most recent revision. Continued use of the game after changes constitutes acceptance of the updated policy.
         </p>
       </section>
 
       <section class="mb-10">
-        <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">7. Contact</h3>
+        <h3 class="text-xl font-bold mb-3 text-[var(--color-text-primary)]">8. Contact</h3>
         <p class="leading-relaxed">
           <a href="mailto:privacy@upgradeyourskull.com" class="underline">privacy@upgradeyourskull.com</a>
         </p>
