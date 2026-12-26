@@ -240,31 +240,8 @@
         ]
     },
     {
-        "name": "Avoid The Gloom",
-        "date": "2013-02",
-        "description": "Stay out of the dark.",
-        "contest": "One Game A Month",
-        "banner": "../images/game/banners/avoidthegloom.png",
-        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
-        "url" : "https://legacy.upgradeyourskull.com/avoidthegloom.html",
-        "platforms": [
-            {
-                "name": "kongregate",
-                "url": "http://www.kongregate.com/games/Floriaen/avoid-the-gloom"
-            },
-            {
-                "name": "newgrounds",
-                "url": "http://www.newgrounds.com/portal/view/612168"
-            },
-            {
-                "name": "gamejolt",
-                "url": "http://gamejolt.com/games/arcade/avoid-the-gloom/12917"
-            }
-        ]
-    },
-    {
         "name": "Colorpath",
-        "date": "2013-01",
+        "date": "2013-02",
         "description": "Take the color clock and reach the door, avoiding the blocks that match your color.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/colorpath.png",
@@ -282,6 +259,29 @@
             {
                 "name": "gamejolt",
                 "url": "http://gamejolt.com/games/platformer/colorpath/12065"
+            }
+        ]
+    },
+    {
+        "name": "Avoid The Gloom",
+        "date": "2013-01",
+        "description": "Stay out of the dark.",
+        "contest": "One Game A Month",
+        "banner": "../images/game/banners/avoidthegloom.png",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
+        "url" : "https://legacy.upgradeyourskull.com/avoidthegloom.html",
+        "platforms": [
+            {
+                "name": "kongregate",
+                "url": "http://www.kongregate.com/games/Floriaen/avoid-the-gloom"
+            },
+            {
+                "name": "newgrounds",
+                "url": "http://www.newgrounds.com/portal/view/612168"
+            },
+            {
+                "name": "gamejolt",
+                "url": "http://gamejolt.com/games/arcade/avoid-the-gloom/12917"
             }
         ]
     },
