@@ -38,6 +38,6 @@ npm run preview
 
 ## Deployment
 
-The site is deployed using Docker via Coolify. Push to the `main` branch to trigger an automatic deployment.
+The site is deployed using Docker via Coolify. Deployment is manual: pushing to `main` does not trigger it.
 
 The `Dockerfile` builds the Astro site and serves static files with nginx.
