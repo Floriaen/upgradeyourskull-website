@@ -4,7 +4,7 @@
 
 ## Quick start
 
-Requires Node.js 22.12+ (pinned via Volta in `package.json`).
+Requires Node.js 22.23.4+ (pinned via Volta in `package.json`).
 
 1.  **Install dependencies.**
 
