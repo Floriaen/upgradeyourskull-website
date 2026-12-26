@@ -16,8 +16,10 @@ export interface Game {
   oldUrl?: string;
   targetUrl?: string;
   description?: string;
+  credit?: string;
   comment?: string;
   contest?: string;
+  unfinished?: boolean;
   platforms?: Platform[];
   sources?: Platform[];
   comments?: Comment[];

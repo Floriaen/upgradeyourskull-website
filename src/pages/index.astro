@@ -4,11 +4,13 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import GameGrid from '../components/GameGrid.astro';
-import ExtrasGraph from '../components/ExtrasGraph.astro';
+import ExperimentsGrid from '../components/ExperimentsGrid.astro';
 import games from '../data/games.json';
 import type { Game } from '../types';
 
 const typedGames = games as Game[];
+const finishedGames = typedGames.filter(game => !game.unfinished);
+const unfinishedGames = typedGames.filter(game => game.unfinished);
 ---
 
 <BaseLayout title="Upgrade Your Skull">
@@ -18,17 +20,21 @@ const typedGames = games as Game[];
 
     <section id="games">
       <SectionHeading title="Games" id="games" />
-      <blockquote class="mb-8 pl-4 italic text-sm"
-        style="border-left:2px solid var(--color-border);color:var(--color-text-muted);margin-left:0">
-        <p class="m-0">&ldquo;Wortest game in the World. No, in All Galaxy. Now tell me cheat, this game impossible complete without death.&rdquo;</p>
-        <p class="m-0">&ldquo;If you can't jump, what's the point?&rdquo;</p>
-      </blockquote>
-      <GameGrid games={typedGames} />
+      <div class="mb-8 flex flex-col gap-4 italic text-sm" style="color:var(--color-text-muted)">
+        <blockquote class="m-0 pl-4" style="border-left:2px solid var(--color-border)">&ldquo;Wortest game in the World. No, in All Galaxy. Now tell me cheat, this game impossible complete without death.&rdquo;</blockquote>
+        <blockquote class="m-0 pl-4" style="border-left:2px solid var(--color-border)">&ldquo;If you can't jump, what's the point?&rdquo;</blockquote>
+      </div>
+      <GameGrid games={finishedGames} />
     </section>
 
-    <section id="extras">
-      <SectionHeading title="Extras" id="extras" />
-      <ExtrasGraph />
+    <section id="unfinished">
+      <SectionHeading title="Unfinished games" id="unfinished" />
+      <GameGrid games={unfinishedGames} />
+    </section>
+
+    <section id="experiments">
+      <SectionHeading title="Experiments" id="experiments" />
+      <ExperimentsGrid />
     </section>
 
   </main>

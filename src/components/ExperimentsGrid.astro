@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import js1k2012 from '../images/experiments/js1k2012.png';
+import js1k2013 from '../images/experiments/js1k2013.png';
+import pixelbutton from '../images/experiments/pixelbutton.png';
+import xcode4 from '../images/experiments/xcode4.png';
+import wait from '../images/experiments/wait.png';
+import weareanonymous from '../images/experiments/weareanonymous.png';
+import chagevara from '../images/experiments/chagevara.png';
+import togglut from '../images/experiments/togglut.png';
+
+const items = [
+  { label: 'js1k 2012',        image: js1k2012,       href: '/brokenheart',                           external: false },
+  { label: 'js1k 2013',        image: js1k2013,       href: 'https://js1k.com/2013-spring/demo/1379', external: true  },
+  { label: 'PixelButton',      image: pixelbutton,    href: '/pixelbutton',                           external: false },
+  { label: 'Xcode Theme',      image: xcode4,         href: '/xcode4',                                external: false },
+  { label: 'Wait...',          image: wait,           href: '/wait',                                  external: false },
+  { label: 'We are Anonymous', image: weareanonymous, href: '/weareanonymous',                        external: false },
+  { label: 'Chagevara',        image: chagevara,      href: '/chagevara',                             external: false },
+  { label: 'Togglut',          image: togglut,        href: 'https://github.com/Cocobricolage/togglut', external: true  },
+];
+---
+
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+  {items.map(item => (
+    <a href={item.href} target={item.external ? '_blank' : undefined} rel={item.external ? 'noreferrer' : undefined}
+      class="block rounded-lg overflow-hidden text-base font-semibold bg-[var(--color-bg-surface)] hover:bg-[var(--color-bg-surface-hover)] transition-colors">
+      <Image src={item.image} alt="" width={400} height={225} format="webp" quality={85}
+        class="w-full object-cover block" style="aspect-ratio:16/9" />
+      <span class="block p-4">{item.label}</span>
+    </a>
+  ))}
+</div>

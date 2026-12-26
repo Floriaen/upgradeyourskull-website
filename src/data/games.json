@@ -1,6 +1,21 @@
 [
     {
+        "name": "Creuseur",
+        "description": "You cannot stop, you cannot climb, you can only go down.",
+        "banner": "../images/game/banners/creuseur.png",
+        "url": "https://play.google.com/store/apps/details?id=com.upgradeyourskull.creuseur",
+        "targetUrl": "blank",
+        "credit": "Sounds and music by <a href=\"https://soundcloud.com/eyemc\" target=\"_blank\">EYEMC</a>",
+        "platforms": [
+            {
+                "name": "google-play",
+                "url": "https://play.google.com/store/apps/details?id=com.upgradeyourskull.creuseur"
+            }
+        ]
+    },
+    {
         "name": "Amazer",
+        "description": "Find the way out of a maze of saws, spikes, lasers and crushing walls.",
         "banner": "../images/game/banners/amazer.png",
         "url": "https://upgradeyourskull.itch.io/amazer",
         "platforms": [
@@ -9,7 +24,7 @@
                 "url": "https://upgradeyourskull.itch.io/amazer"
             }
         ],
-        "description": "Sounds and music by <a href=\"https://soundcloud.com/mindbrain\" target=\"_blank\">David Young</a>",
+        "credit": "Sounds and music by <a href=\"https://soundcloud.com/mindbrain\" target=\"_blank\">David Young</a>",
         "comment": "",
         "sources": [
             {
@@ -20,8 +35,10 @@
     },
     {
         "name": "Downfall",
+        "description": "Survive at the bottom of a well while spikes come out of the walls.",
+        "unfinished": true,
         "banner": "../images/game/banners/downfall.png",
-        "description": "Music by Felix",
+        "credit": "Music by Felix",
         "url": "/downfall",
         "sources": [
             {
@@ -32,11 +49,11 @@
     },
     {
         "name": "Digger",
+        "description": "Dig down as deep as you can.",
         "contest": "js13k",
         "banner": "../images/game/banners/digger.jpg",
         "url": "https://js13kgames.com/games/digger/index.html",
         "targetUrl": "blank",
-        "description": "Created during js13k contest",
         "platforms": [
             {
                 "name": "js13k",
@@ -52,20 +69,21 @@
     },
     {
         "name": "R",
+        "description": "Shoot your way through swarms of red diamonds.",
+        "unfinished": true,
         "contest": "LD31",
         "banner": "../images/game/banners/r.jpg",
         "oldUrl": "http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=4562",
         "targetUrl": "blank",
-        "url":"/r",
-        "description": "Created during ld31 contest"
+        "url":"/r"
     },
     {
         "name": "Genesis",
+        "description": "Match and merge the elements to keep your ground as low as you can.",
         "contest": "js13k",
         "banner": "../images/game/banners/genesis.png",
         "url": "https://js13kgames.com/games/genesis/index.html",
         "targetUrl": "blank",
-        "description": "JS13K",
         "platforms": [
             {
                 "name": "js13k",
@@ -81,10 +99,11 @@
     },
     {
         "name": "Red Man",
+        "description": "Play as Red Man through six levels.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/redman.png",
         "url": "https://legacy.upgradeyourskull.com/redman.html",
-        "description": "Music by <a href=\"https://soundcloud.com/grace-in-space\" target=\"_blank\">Grace Zarczynska</a>",
+        "credit": "Music by <a href=\"https://soundcloud.com/grace-in-space\" target=\"_blank\">Grace Zarczynska</a>",
         "platforms": [
             {
                 "name": "newgrounds",
@@ -98,10 +117,11 @@
     },
     {
         "name": "Bloody Party",
+        "description": "Grab the money and avoid the blood monsters.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/bloodyparty.png",
         "url": "https://legacy.upgradeyourskull.com/bloodyparty.html",
-        "description": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">@BobbyDrano</a>",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
         "platforms": [
             {
                 "name": "gamejolt",
@@ -111,17 +131,19 @@
     },
     {
         "name": "Live To Die",
+        "description": "I need your help.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/livetodie.png",
         "url": "https://legacy.upgradeyourskull.com/livetodie.html",
-        "description": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">@BobbyDrano</a>"
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>"
     },
     {
         "name": "Reaching The Hatch",
+        "description": "Shoot your way to the hatch, again and again.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/reachingthehatch.png",
         "url": "https://legacy.upgradeyourskull.com/reachingthehatch.html",
-        "description": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">@BobbyDrano</a>",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
         "platforms": [
             {
                 "name": "newgrounds",
@@ -135,10 +157,11 @@
     },
     {
         "name": "Sewer World",
+        "description": "Collect all the coins and reach the end.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/sewerworld.png",
         "url": "https://legacy.upgradeyourskull.com/sewerworld.html",
-        "description": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">@BobbyDrano</a>",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
         "comments": [
             {
                 "source": "pcgamer.com",
@@ -159,10 +182,11 @@
     },
     {
         "name": "Pests",
+        "description": "Collect as many pills as you can without dying.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/pests.png",
         "url": "https://legacy.upgradeyourskull.com/pests.html",
-        "description": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">@BobbyDrano</a>",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
         "platforms": [
             {
                 "name": "newgrounds",
@@ -182,10 +206,11 @@
     },
     {
         "name": "Marsh",
+        "description": "Fight your way through with lasers and rockets.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/marsh.png",
         "url": "https://legacy.upgradeyourskull.com/marsh.html",
-        "description": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">@BobbyDrano</a>",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
         "platforms": [
             {
                 "name": "kongregate",
@@ -203,9 +228,10 @@
     },
     {
         "name": "Avoid The Gloom",
+        "description": "Stay out of the dark.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/avoidthegloom.png",
-        "description": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">@BobbyDrano</a>",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
         "url" : "https://legacy.upgradeyourskull.com/avoidthegloom.html",
         "platforms": [
             {
@@ -224,10 +250,11 @@
     },
     {
         "name": "Colorpath",
+        "description": "Take the color clock and reach the door, avoiding the blocks that match your color.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/colorpath.png",
         "url": "https://legacy.upgradeyourskull.com/colorpath.html",
-        "description": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">@BobbyDrano</a>",
+        "credit": "Music by <a href=\"https://twitter.com/BobbyDrano\" target=\"_blank\">Nathan Kloke</a>",
         "platforms": [
             {
                 "name": "kongregate",
@@ -245,9 +272,10 @@
     },
     {
         "name": "The Column",
+        "description": "Climb the column with side jumps and grab all the money you can.",
         "banner": "../images/game/banners/thecolumn.png",
         "url": "https://legacy.upgradeyourskull.com/thecolumn.html",
-        "description": "Music by xpeasmanx",
+        "credit": "Music by xpeasmanx",
         "platforms": [
             {
                 "name": "kongregate",
@@ -265,26 +293,31 @@
     },
     {
         "name": "The World",
+        "description": "Run around a tiny planet and jump through the rings.",
+        "unfinished": true,
         "banner": "../images/game/banners/theworld.png",
-        "description": "Created during ld23 contest, never submitted",
+        "contest": "LD23",
         "url": "/ld23"
     },
     {
         "name": "The Vampire",
+        "description": "Play as a vampire in a small world of tiles.",
+        "unfinished": true,
         "banner": "../images/game/banners/vampire.png",
-        "description": "Prototype, tile based game",
         "url": "/vampire"
     },
     {
         "name": "Snake",
+        "description": "Guide the worm and infect the carrots to find as many items as possible.",
         "banner": "../images/game/banners/snake.png",
         "contest": "",
         "url": "/snake"
     },
     {
         "name": "The Fall",
+        "description": "How far can you fall?",
         "banner": "../images/game/banners/thefall.jpg",
-        "description": "Created during ld48 contest",
+        "contest": "LD48",
         "url": "/thefall/ld48/"
     }
 ]

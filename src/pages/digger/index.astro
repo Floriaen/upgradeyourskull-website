@@ -60,6 +60,15 @@ import screenshot from '../../images/digger/screenshot.png';
         color: #bbb;
       }
 
+      .credit a {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      .credit a:hover {
+        text-decoration: underline;
+      }
+
       .store {
         display: inline-flex;
         align-items: center;
@@ -101,12 +110,12 @@ import screenshot from '../../images/digger/screenshot.png';
   <body>
     <main>
       <h1>CREU<br />SEUR</h1>
-      <a href="#" class="store" aria-label="Soon available on Google Play">
-        <span>Soon available on</span>
+      <a href="https://play.google.com/store/apps/details?id=com.upgradeyourskull.creuseur" target="_blank" rel="noreferrer" class="store" aria-label="Available on Google Play">
+        <span>Available on</span>
         <img src="/icons/google-play.svg" alt="Google Play" width="44" height="44" loading="lazy" decoding="async" />
       </a>
       <Image src={screenshot} alt="Creuseur screenshot" class="screenshot" loading="lazy" decoding="async" />
-      <p class="credit">Music by EYEMC</p>
+      <p class="credit">Music by <a href="https://soundcloud.com/eyemc" target="_blank" rel="noreferrer">EYEMC</a></p>
       <Image src={logo} alt="Upgrade Your Skull" class="logo" loading="lazy" decoding="async" />
       <footer>© 2026 Upgrade Your Skull</footer>
     </main>

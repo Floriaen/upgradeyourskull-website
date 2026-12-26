@@ -63,6 +63,10 @@ const hasLinks = platforms.length > 0 || sources.length > 0;
       )}
     </h3>
 
+    {/* Always rendered: keeps descriptions aligned when there is no credit */}
+    <p class="text-xs m-0 min-h-4" style="color:var(--color-text-muted)"
+      set:html={game.credit ?? ''} />
+
     {game.description && (
       <p class="text-sm m-0" style="color:var(--color-text-secondary)"
         set:html={game.description} />
