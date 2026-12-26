@@ -1,6 +1,7 @@
 [
     {
         "name": "Creuseur",
+        "date": "2026-12-24",
         "description": "You cannot stop, you cannot climb, you can only go down.",
         "banner": "../images/game/banners/creuseur.png",
         "url": "https://play.google.com/store/apps/details?id=com.upgradeyourskull.creuseur",
@@ -15,6 +16,7 @@
     },
     {
         "name": "Amazer",
+        "date": "2016-10",
         "description": "Find the way out of a maze of saws, spikes, lasers and crushing walls.",
         "banner": "../images/game/banners/amazer.png",
         "url": "https://upgradeyourskull.itch.io/amazer",
@@ -35,6 +37,7 @@
     },
     {
         "name": "Downfall",
+        "date": "2015-06",
         "description": "Survive at the bottom of a well while spikes come out of the walls.",
         "unfinished": true,
         "banner": "../images/game/banners/downfall.png",
@@ -49,6 +52,7 @@
     },
     {
         "name": "Digger",
+        "date": "2015-09",
         "description": "Dig down as deep as you can.",
         "contest": "js13k",
         "banner": "../images/game/banners/digger.jpg",
@@ -69,6 +73,7 @@
     },
     {
         "name": "R",
+        "date": "2014-12",
         "description": "Shoot your way through swarms of red diamonds.",
         "unfinished": true,
         "contest": "LD31",
@@ -79,6 +84,7 @@
     },
     {
         "name": "Genesis",
+        "date": "2014-09",
         "description": "Match and merge the elements to keep your ground as low as you can.",
         "contest": "js13k",
         "banner": "../images/game/banners/genesis.png",
@@ -99,6 +105,7 @@
     },
     {
         "name": "Red Man",
+        "date": "2013-12",
         "description": "Play as Red Man through six levels.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/redman.png",
@@ -117,6 +124,7 @@
     },
     {
         "name": "Bloody Party",
+        "date": "2013-10",
         "description": "Grab the money and avoid the blood monsters.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/bloodyparty.png",
@@ -131,6 +139,7 @@
     },
     {
         "name": "Live To Die",
+        "date": "2013",
         "description": "I need your help.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/livetodie.png",
@@ -139,6 +148,7 @@
     },
     {
         "name": "Reaching The Hatch",
+        "date": "2013-10",
         "description": "Shoot your way to the hatch, again and again.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/reachingthehatch.png",
@@ -157,6 +167,7 @@
     },
     {
         "name": "Sewer World",
+        "date": "2013-08",
         "description": "Collect all the coins and reach the end.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/sewerworld.png",
@@ -182,6 +193,7 @@
     },
     {
         "name": "Pests",
+        "date": "2013-05",
         "description": "Collect as many pills as you can without dying.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/pests.png",
@@ -206,6 +218,7 @@
     },
     {
         "name": "Marsh",
+        "date": "2013-03",
         "description": "Fight your way through with lasers and rockets.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/marsh.png",
@@ -228,6 +241,7 @@
     },
     {
         "name": "Avoid The Gloom",
+        "date": "2013-02",
         "description": "Stay out of the dark.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/avoidthegloom.png",
@@ -250,6 +264,7 @@
     },
     {
         "name": "Colorpath",
+        "date": "2013-01",
         "description": "Take the color clock and reach the door, avoiding the blocks that match your color.",
         "contest": "One Game A Month",
         "banner": "../images/game/banners/colorpath.png",
@@ -272,6 +287,7 @@
     },
     {
         "name": "The Column",
+        "date": "2012-08-30",
         "description": "Climb the column with side jumps and grab all the money you can.",
         "banner": "../images/game/banners/thecolumn.png",
         "url": "https://legacy.upgradeyourskull.com/thecolumn.html",
@@ -293,6 +309,7 @@
     },
     {
         "name": "The World",
+        "date": "2012-04",
         "description": "Run around a tiny planet and jump through the rings.",
         "unfinished": true,
         "banner": "../images/game/banners/theworld.png",
@@ -301,6 +318,7 @@
     },
     {
         "name": "The Vampire",
+        "date": "2012",
         "description": "Play as a vampire in a small world of tiles.",
         "unfinished": true,
         "banner": "../images/game/banners/vampire.png",
@@ -308,6 +326,7 @@
     },
     {
         "name": "Snake",
+        "date": "2012-03",
         "description": "Guide the worm and infect the carrots to find as many items as possible.",
         "banner": "../images/game/banners/snake.png",
         "contest": "",
@@ -315,9 +334,10 @@
     },
     {
         "name": "The Fall",
+        "date": "2011-10",
         "description": "How far can you fall?",
         "banner": "../images/game/banners/thefall.jpg",
-        "contest": "LD48",
+        "contest": "October Challenge",
         "url": "/thefall/ld48/"
     }
 ]

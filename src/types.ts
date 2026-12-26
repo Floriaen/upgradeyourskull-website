@@ -11,6 +11,8 @@ export interface Comment {
 
 export interface Game {
   name: string;
+  /** ISO date, as precise as known: YYYY, YYYY-MM or YYYY-MM-DD */
+  date?: string;
   banner?: string;
   url?: string;
   oldUrl?: string;
